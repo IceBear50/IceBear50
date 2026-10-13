@@ -1,5 +1,5 @@
 
-# Gaurav S
+# Gaurav Sudish
 
 **Computer Science Student** — building AI-powered systems, full-stack applications, and productivity tools.
 
